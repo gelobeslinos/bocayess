@@ -1,0 +1,43 @@
+/* Home page container */
+.home-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333333;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Welcome heading */
+.home-container h2 {
+  color: #10c054;
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+/* Student info card */
+.student-info {
+  background-color: #f2f6ff;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  display: inline-block;
+  text-align: left;
+}
+
+/* Bold labels for details */
+.student-info p strong {
+  color: #15770c;
+}
+
+/* Paragraph description */
+.home-container p:last-child {
+  margin-top: 20px;
+  font-size: 1.05rem;
+  color: #555555;
+}

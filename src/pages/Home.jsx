@@ -6,7 +6,7 @@ const Home = () => {
     <div className="home-container">
       <h2>Welcome to the Student Info App!</h2>
       <div className="student-info">
-        <p><strong>Name:</strong> Reimer D. Torres</p>
+        <p><strong>Name:</strong> Melvern M. Bocayes</p>
         <p><strong>Course:</strong> 4itE</p>
         <p><strong>Class:</strong> ITEW6</p>
       </div>

@@ -8,7 +8,7 @@ body {
 
 /* Header */
 header {
-  background-color: #4a90e2;
+  background-color: #1af07a;
   color: white;
   padding: 20px;
   text-align: center;
@@ -24,7 +24,7 @@ nav {
 
 nav a {
   text-decoration: none;
-  color: #4a90e2;
+  color: #0c642e;
   font-weight: bold;
   margin: 0 15px;
   padding: 8px 12px;
@@ -33,7 +33,7 @@ nav a {
 }
 
 nav a:hover {
-  background-color: #4a90e2;
+  background-color: #33a716;
   color: white;
 }
 
@@ -60,7 +60,7 @@ nav a:hover {
   padding: 6px 10px;
   border: none;
   border-radius: 4px;
-  background-color: #4a90e2;
+  background-color: #0caa60;
   color: white;
   cursor: pointer;
   margin-top: 10px;
